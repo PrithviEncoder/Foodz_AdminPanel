@@ -1,0 +1,147 @@
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #F7F9FC;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.order-item {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #E0E6ED;
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #505050;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.order-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-item img {
+    width: 50px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.order-item-food, .order-item-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.order-item-name {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.order-item-address {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.order-item-phone {
+    color: #888;
+    font-size: 13px;
+}
+
+.order-item select {
+    background-color: #2F3E46;
+    color: white;
+    width: max(10vw, 120px);
+    padding: 8px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+.order-item select:hover {
+    background-color: #354F52;
+}
+
+.order-item select:focus {
+    outline: 2px solid #354F52;
+}
+
+.cancel-button {
+    background-color: #E63946;
+    color: #fff;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    font-size: 12px;
+}
+
+.cancel-button:hover {
+    background-color: #D62828;
+    transform: translateY(-2px);
+}
+
+.cancel-button:active {
+    transform: scale(0.95);
+}
+
+.order h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2F3E46;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1000px) {
+    .order-item {
+        font-size: 12px;
+        grid-template-columns: 0.5fr 2fr 1fr;
+        padding: 15px 8px;
+    }
+
+    .order-item select {
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    .order-item img {
+        width: 40px;
+    }
+
+    .cancel-button {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 600px) {
+    .order-item {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .order-item img {
+        margin: 0 auto 10px;
+    }
+
+    .cancel-button, .order-item select {
+        margin-top: 10px;
+        margin: auto;
+        text-align: center;
+        width: 80%;
+    }
+}

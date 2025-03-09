@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+.sidebar{
+    width: 18%;
+    min-height: 100vh;
+    border:1.5px solid #a9a9a9;
+    border-top:0;
+    font-size: max(1vw,10px);
+}
+
+.sidebar-options{
+    @apply pt-12 pl-[20%] flex flex-col gap-5
+}
+
+.sidebar-option p{
+    @apply hidden sm:block
+}
+
+.sidebar-option{
+    border:2px solid #a9a9a9;
+    border-right: 0;
+    border-radius: 5px 0 0 5px;
+    @apply flex items-center gap-3 p-2 cursor-pointer
+}
+
+.sidebar-option.active{
+    background: linear-gradient(90deg, #2C3E50, #4CA1AF);
+
+
+color: white;
+border-color: rgb(113, 112, 112);
+animation:loading 1s ease-out;
+}
+
+@keyframes loading{
+ from{
+    width: 0;
+ }
+to{
+    width: 100%;
+}
+
+}

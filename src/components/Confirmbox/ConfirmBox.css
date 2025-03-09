@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+
+.confirm-box-container{
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    border:1px solid #a9a9a9;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    gap:35px;
+    background-color: white;
+    
+}
+.confirm-cancel-btn{
+    display: flex;
+    justify-content: space-around;
+}
+
+.confirm-cancel-btn button{
+    border: 1px solid #a9a9a9;
+    padding: 5px 8px;
+    border-radius: 6px;
+    color: #474343;
+}

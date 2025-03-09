@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.navbar{
+   @apply flex justify-between items-center px-[4%] py-2
+}
+
+.navbar .logo{
+    width: max(15%,80px);
+}
+
+.navbar .profile{
+    width: 40px;
+}
+

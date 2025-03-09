@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+.list-table-format {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 0.5fr;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 1px solid #cacaca;
+    font-size: 13px;
+}
+
+.list-table-format.title {
+    background-color: #f9f9f9;
+}
+
+.list-table-format img {
+    width: 50px;
+}
+
+.remove-btn {
+    width: 80px;
+    text-align: center;
+    padding: 5px 8px;
+    border-radius: 5px;
+    background-color: rgb(108, 106, 106);
+    color: white
+}
+
+@media (max-width:1100px) {
+    .remove-btn {
+        width: 50px;
+        font-size: 9px;
+        padding: 3px 5px;
+    }
+}
+
+@media(max-width:600px) {
+    .list-table-format.title {
+        font-size: 9px;
+    }
+
+    .list-table-format p {
+        font-size: 8px;
+    }
+
+    .remove-btn {
+        width: 20px;
+        font-size: 6px;
+        padding: 3px 4px;
+    }
+}
